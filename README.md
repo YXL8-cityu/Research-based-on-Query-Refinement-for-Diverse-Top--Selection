@@ -27,7 +27,7 @@ print(refinement.conditions)
 
 ### Constraints
 
-* Constraints are for restrict what user really want to find for the query, so that the refinement algorithm could modify the query closer to user's actual needs.
+* `Constraints` are for restrict what user really want to find for the query, so that the refinement algorithm could modify the query closer to user's actual needs.
 * `Constraints` holds many instances of `Constraint`
     - An instance of `Constraint` is initialized with a `Group` and a tuple `(k, cardinality)`
     - A `Group` is initialized with an attribute from the database, and a value in its domain
@@ -53,4 +53,4 @@ print(refinement.conditions)
 
 * The whole testing part was finished in the [ranking_refinements/test.ipynb] file.
 * We tried with the multiple examples in the main function. To specify we will illustrate the procedure with candidate.csv
-* The initial query sql is 'SELECT * FROM "data/candidates.csv" WHERE ("Major" = \'CS\' OR Major = \'EE\') AND "Hours" >= 90 AND "Hours" <= 100 ORDER BY "Gpa" DESC'. After the refinement the query was changed to "SELECT * FROM 'data/candidates.csv' WHERE (Major = 'CS' OR Major = 'EE') AND Hours >= 90 AND Hours <= 110 ORDER BY Gpa DESC". And after replace the initial query with the refined query. We found out the the output is consistent.
+* The initial query sql is `'SELECT * FROM "data/candidates.csv" WHERE ("Major" = \'CS\' OR Major = \'EE\') AND "Hours" >= 90 AND "Hours" <= 100 ORDER BY "Gpa" DESC'`. After the refinement the query was changed to `"SELECT * FROM 'data/candidates.csv' WHERE (Major = 'CS' OR Major = 'EE') AND Hours >= 90 AND Hours <= 110 ORDER BY Gpa DESC"`. And after replace the initial query with the refined query. We found out the the output is consistent.
