@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Id,Type,Hours
 1,t.c.,100
 2,g.a.,60
@@ -6,4 +7,14 @@ Id,Type,Hours
 5,r.l.,95
 6,t.c.,100
 7,t.c.,110
+=======
+Id,Type,Hours
+1,t.c.,100
+2,g.a.,60
+3,t.c.,75
+4,g.a.,80
+5,r.l.,95
+6,t.c.,100
+7,t.c.,110
+>>>>>>> b4eb08f (commit)
 8,r.l.,100

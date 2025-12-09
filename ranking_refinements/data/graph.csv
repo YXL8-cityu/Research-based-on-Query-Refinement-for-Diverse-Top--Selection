@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Edge,Vertex
 1,A
 1,B
@@ -13,4 +14,21 @@ Edge,Vertex
 6,J
 7,A
 7,K
+=======
+Edge,Vertex
+1,A
+1,B
+2,A
+2,C
+3,B
+3,C
+4,A
+4,H
+5,A
+5,I
+6,A
+6,J
+7,A
+7,K
+>>>>>>> b4eb08f (commit)
 99,x

@@ -1,7 +1,10 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Research-based-on-Query-Refinement-for-Diverse-Top--Selection
 Try to understand the logic of Query Refinement for Diverse Top-𝑘 Selection
 =======
+=======
+>>>>>>> b4eb08f (commit)
 # Query Refinement for Diverse Top-k Selection
 
 This repository contains the ① reproducibility package for running our experiments and ② the implementation of our algorithm, which may be imported and used as a Python library.
@@ -133,4 +136,7 @@ print(refinement.conditions)
         + `max_deviation`: Maximum average deviation allowed from the constraint set
         + `useful_method`: One of `UsefulMethod.QUERY_DISTANCE, UsefulMethod.MAX_ORIGINAL, UsefulMethod.KENDALL_DISTANCE`
         + `method`: One of `RefinementMethod.MILP_OPT, RefinementMethod.MILP, RefinementMethod.BRUTE_PROV, RefinementMethod.BRUTE`
+<<<<<<< HEAD
 >>>>>>> 4461a53 (init)
+=======
+>>>>>>> b4eb08f (commit)
