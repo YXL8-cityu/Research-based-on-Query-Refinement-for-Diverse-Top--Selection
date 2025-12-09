@@ -4,7 +4,7 @@
 
 * All of the source code for implementation is in `ranking_refinements` folder
     * [ranking_refinements/fair.py] contains the key components of the implementation, and some example scenarios that may be run by evaluating the file
-    * [ranking_refinements/test.ipynb] contains the progress of how we test the effect of fair.py's core code and help better understand the MILP algorithm
+    * [ranking_refinements/test.ipynb] contains the progress of how we test the effect of fair.py's core code and help better understand the `MILP` algorithm
 
 ## Running the algorithm
 
@@ -52,5 +52,5 @@ print(refinement.conditions)
 ## Testing procedure
 
 * The whole testing part was finished in the [ranking_refinements/test.ipynb] file.
-* We tried with the multiple examples in the main function. To specify we will illustrate the procedure with candidate.csv
+* We tried with the multiple examples in the main function. To specify we will illustrate the procedure with `candidate.csv`
 * The initial query sql is `'SELECT * FROM "data/candidates.csv" WHERE ("Major" = \'CS\' OR Major = \'EE\') AND "Hours" >= 90 AND "Hours" <= 100 ORDER BY "Gpa" DESC'`. After the refinement the query was changed to `"SELECT * FROM 'data/candidates.csv' WHERE (Major = 'CS' OR Major = 'EE') AND Hours >= 90 AND Hours <= 110 ORDER BY Gpa DESC"`. And after replace the initial query with the refined query. We found out the the output is consistent.
